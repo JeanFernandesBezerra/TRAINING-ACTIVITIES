@@ -16,17 +16,17 @@ Características:
 - Permite verificar se um elemento existe com contains().
 
 =====================================================================
-   [CARACTERISTICAS]   |     [ARRAYLIST]     |        [HASHMAP]
+   [CARACTERISTICAS]   |      [HASHMAP]      |        [HASHSET]
 -----------------------|---------------------|------------------------
 armazena               |    chave e valor    |        elementos
 -----------------------|---------------------|------------------------
-duplicatas             |      chaves não     |           nao
+duplicatas             |chaves não/ val. sim |           nao
 -----------------------|---------------------|------------------------
 busca                  |        get()        |        contains()
 -----------------------|---------------------|------------------------
-adicionar              |        put()        |         remove()
+adicionar              |        put()        |           add()
 -----------------------|---------------------|------------------------
-remover                |         nao         |           nao
+remover                |       remove()      |         remove()
 ======================================================================
 
 ----------------------------------------------
