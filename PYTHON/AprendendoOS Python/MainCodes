@@ -1,0 +1,36 @@
+===========================================
+1. NAVEGAÇÃO E LEITURA (olhando o ambiente)
+-------------------------------------------
+▶ os.getcwd() —— retorna o caminho da pasta do script
+
+▶ os.listdir(caminho) —— retorna o nome de tudo dentro da pasta
+
+▶ os.scandir(caminho) —— retorna nome,tamanho e data de criação de tudo dentro da pasta
+------------------------------------------
+===========================================
+2. CRIAÇÃO E REMOÇÃO (alterando o ambiente)
+------------------------------------------
+▶ os.mkdir(caminho) —— cria uma única pasta nova
+
+▶ os.makedirs(caminho) —— cria uma árvore de pastas de uma só vez
+ex: pasta_mae/pasta_filha/pasta_neta
+
+▶ os.remove(caminho) —— deleta um arquivo específico
+
+▶ os.rmdir(caminho) —— deleta uma pasta,se estiver vazia
+
+▶ os.rename(nome_antigo, nome_novo) —— renomeia um arquivo ou pasta
+-----------------------------------------
+=========================================
+3. MÓDULO os.path (lindando com caminhos e extensões)
+
+▶ os.path.exists(caminho) —— retorna True se o arquivo da pasta existir, False se não
+
+▶ os.path.join(caminho1, caminho2) —— junta duas partes de um caminho com a barra correta do sistema operacional; evitando bugs entre windows e linux
+
+▶ os.path.isfile(caminho) —— verifica se o caominho aponta para um arquivo (isfile)
+
+▶ os.path.isdir(caminho) —— verifica se o caominho aponta para uma pasta (isdir)
+
+▶ os.path.splitext(arquivo) —— separa o nome do arquivo da sua extensão; retorna uma tupla
+ex: ('Foto', '.jpg')

@@ -1,0 +1,90 @@
+#TECNICAS DE FORMAT 01
+{:X}   | escreve em X espaços
+{:^X}  | centraliza em X espaços
+{:>X}  | poe a direita em X espaços
+{:<X}  | poe a esquerda em X espaços
+{:=^X} | por = onde seria os espaços
+
+exemplo: print("{:=^10}".format("oi"))
+==================================
+#TECNICAS DE FORMAT 02
+variave_1 = "Sol"
+variavel_2 = input(print('oi {}'.format(variavel_1)))
+
+#TECNICAS DE FORMAT 03
+{:.Xf} | indica a quantidade de casas decimais
+==================================
+
+#TECNICAS DE VETORES 01
+frase = 'Uma frase qualquer'
+print(frase[3:10: 2]) | primeiro valor: posição inicial; segundo valor: posição final; terceiro valor: numero de saltos
+
+print(frase.count('u')) | retorna 2
+
+print(frase.upper().count('u')) | retorna 3
+
+print(len(frase)) | retorna 18
+
+print(len(frase.strip)) | retorna 16
+
+print(frase.replace('qualquer', 'bonita')
+
+print('banana' in frase) | retorna true ou false para dizer se existe ou nao
+
+print(frase.find('Uma') | retorna a posição , se não houver retorna -1
+
+dividido = frase.split()    #RELEMBRANDO: frase = 'Uma frase qualquer'
+print(divido) | mostra cada valor ['Uma','frase','qualquer']
+
+print(dividido[0]) | mostra o valor da posição 'Uma'
+
+print (dividido[0][1]) | mostra o valor da posição do valor 'm'
+
+print(''.join(palavra)) | junta o string novamente usando nenhum espaço (o que tiver dentro das '' será o elemento usado)
+
+==================================
+
+#TECNICAS DE VETORES 02
+nomeVetor.append('alguma coisa') | adiciona algo ao vetor
+
+nomeVetor.insert(posição, 'alguma coisa') | adiciona algo na posição desejada,abre um novo espaço
+
+del nomeVetor[posição]
+ou nomeVetor.pop(posição)
+ou nomeVetor.remove('alguma coisa') | deleta o elemento
+nomeVetor.pop() | remove o último
+
+nomeVetor.sort() | organiza
+nomeVetor.sort(reverse=True) | organiza ao contrario
+len(nomeVetor) | número de elementos no vetor
+
+nomeVetor = list()
+nomeVetor.append('nomePessoa1')
+nomeVetor.append('40')
+grupoVetor = list()
+grupoVetor.append(nomeVetor[:])
+nomeVetor[0] = 'nomePessoa2'
+nomeVetor[1] = 22
+grupoVetor.append(nomeVetor[:])
+print(grupoVetor)
+
+==================================
+DICIONÁRIOS {}
+
+dados = dict()
+dados = {'nome': 'Pedro'}
+print(dados['nome']) #Pedro
+print(dados['idade'}) #25
+
+dados['sexo'] = 'M'
+del dados['idade']
+
+filme = {
+    'titulo': 'Star Wars',
+    'ano':1977,
+    'diretor':'George Lucas'
+}
+
+print(filme.values()) | mostra os valores
+print(filme.keys()) | mostra as chaves
+print(filme.items()) | mostra os valores e as chaves

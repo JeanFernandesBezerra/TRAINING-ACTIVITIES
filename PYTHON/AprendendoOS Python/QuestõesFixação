@@ -1,0 +1,145 @@
+===============================================================
+---------------------------------------------------------------
+01. Qual função você usa para descobrir em qual diretório (pasta) o seu script está sendo executado
+    neste exato momento?
+
+    ▶ RESPOSTA:
+        os.getcwd()
+
+
+===============================================================
+---------------------------------------------------------------
+02. Se você usar a função os.listdir(), qual é a estrutura de dados padrão do Python que ela vai
+    te devolver?
+
+    ▶ RESPOSTA:
+        retorna os nomes dos arquivos na pasta em lista ['arquivo1.txt' , 'pasta2']
+
+
+===============================================================
+---------------------------------------------------------------
+03. Por que é perigoso tentar criar uma pasta usando os.mkdir() sem antes usar os.path.exists()?
+
+    ▶ RESPOSTA:
+        vai dar error de FileExistsError, por isso é importante usar o os.path.exists() antes
+
+
+
+===============================================================
+---------------------------------------------------------------
+04. Qual é a diferença prática entre os.mkdir() e os.makedirs()?
+
+    ▶ RESPOSTA:
+        o primeiro cria apenas uma pasta
+        o segundo cria pastas dentro de pastas
+
+
+===============================================================
+---------------------------------------------------------------
+05. Imagine que você tem uma variável caminho = "C:/Meus_Documentos". Qual função você usaria para pegar
+    todos os itens dentro dela?
+
+    ▶ RESPOSTA:
+        os.listdir("C:/Meus_Documentos")
+
+
+===============================================================
+---------------------------------------------------------------
+06. Você quer apagar uma pasta chamada "Projetos_Antigos", mas ela contém dezenas de arquivos .txt. O que
+    acontece se você usar os.rmdir() nela?
+
+    ▶ RESPOSTA:
+        não é possível deletar porque há arquivos dentro,primeiro precisa mover eles
+
+
+===============================================================
+---------------------------------------------------------------
+07. Qual é a utilidade da função os.path.join() ao invés de simplesmente somar strings como pasta + "/" + arquivo?
+
+    ▶ RESPOSTA:
+        junta barras diferentes para evitar bugs entre sistemas operacionais
+
+
+
+===============================================================
+---------------------------------------------------------------
+08. Você tem a string "relatorio_financeiro.pdf". Qual função do os.path divide isso em uma tupla contendo
+    ("relatorio_financeiro", ".pdf")?
+
+     ▶ RESPOSTA:
+        os.path.splitext("relatorio_financeiro.pdf")
+
+
+===============================================================
+---------------------------------------------------------------
+09. Como você deleta um arquivo chamado "lixo.txt" da sua máquina usando a os?
+
+     ▶ RESPOSTA:
+       os.remove("lixo.txt")
+
+
+===============================================================
+---------------------------------------------------------------
+10. Você precisa mudar o nome de um arquivo de "foto_01.png" para "perfil.png". Qual função faz isso?
+
+     ▶ RESPOSTA:
+        os.rename("foto_01.png" , "perfil.png")
+
+
+
+===============================================================
+---------------------------------------------------------------
+11. Se você fizer um laço for item in os.listdir():, como você usa os.path.isfile() para garantir que o laço
+    só faça ações nos arquivos, ignorando as pastas?
+
+     ▶ RESPOSTA:
+        for item in os.listdir(caminho):
+            if os.path.isfile(item):
+                ação
+            else:
+                ação
+
+
+
+===============================================================
+---------------------------------------------------------------
+12. O que a função os.path.isdir() retorna se você passar para ela o nome de um arquivo de texto ao invés do
+    nome de uma pasta?
+
+    ▶ RESPOSTA:
+        Se você perguntar se um arquivo de texto é uma pasta usando os.path.isdir("lixo.txt"),
+        a função simplesmente retorna False. Ela não dá erro.
+
+
+
+===============================================================
+---------------------------------------------------------------
+13. No módulo os.path, existe uma função que retorna um valor booleano (True ou False) se um item já existir no
+    seu computador. Qual é ela?
+
+     ▶ RESPOSTA:
+        os.path.exists()
+
+
+===============================================================
+---------------------------------------------------------------
+14. Baseado no Mundo 2/3 do Python: como você criaria um código simples que usa os.listdir() e imprime apenas os
+    arquivos que terminam em .jpg? (Pense em como fatiar strings ou checar o final delas).
+
+    ▶ RESPOSTA:
+        for item in os.listdir(caminho):
+            if item.endswith('.jpg'): # Jeito mais pythônico
+                print(item)
+
+            # OU usando fatiamento de string do Mundo 1/2:
+            # if item[-4:] == '.jpg':
+
+
+===============================================================
+---------------------------------------------------------------
+15. A biblioteca os deleta, renomeia e cria. Mas qual foi a biblioteca embutida do Python que eu mencionei antes,
+    que trabalha junto com a os e serve para mover arquivos de uma pasta para outra?
+
+    ▶ RESPOSTA:
+        A biblioteca "irmã" da os responsável por mover arquivos pesados de um lado para o outro se chama shutil
+
